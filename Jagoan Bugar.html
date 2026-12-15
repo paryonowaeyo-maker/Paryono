@@ -1,0 +1,361 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+</head>
+<body>
+<title>Jagoan Bugar</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Media pembelajaran interaktif PJOK kelas 4 SD tentang kebugaran jasmani. Berisi materi, kartu komponen kebugaran, animasi gerakan, penghitung denyut nadi, empat permainan, dan kuis. Bergaya lapangan olahraga yang ceria.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@500;700;800&display=swap">
+<style>
+/* Layout: satu kolom, peta menu berupa pos-pos latihan; bilah kemajuan seperti lintasan lari */
+:root{color-scheme:light;--bg:#eaf6ff;--card:#fff;--ink:#16324a;--mute:#4f6b80;--track:#c8462c;--grass:#177a4b;--sun:#ffc531;--line:#cfe3f1;--soft:#fff5d6;--ok:#dcf4e6;--no:#ffe3dd;
+--head:'Baloo 2','Nunito',system-ui,sans-serif;--body:'Nunito',system-ui,sans-serif}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(2.2rem,9vw,3.6rem);font-weight:800}h2{font-size:1.8rem}h3{font-size:1.25rem}
+p{margin:0 0 .8em}
+.wrap{max-width:760px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:16px 40px}
+header{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+header b{font:800 1.2rem var(--head);margin-right:auto}
+button{font:800 1rem var(--body);color:var(--ink);background:var(--card);border:2px solid var(--line);border-bottom-width:5px;border-radius:14px;padding:9px 16px;cursor:pointer;min-height:46px}
+button:active{transform:translateY(2px)}button:focus-visible{outline:3px solid var(--track);outline-offset:2px}
+button:disabled{cursor:default;opacity:.75}
+.main{background:var(--track);border-color:#8f2e1b;color:#fff}
+.lane{height:18px;border-radius:9px;background:var(--track);position:relative;margin:4px 0 20px;border:2px solid #8f2e1b}
+.lane i{position:absolute;inset:0;border-top:2px dashed #fff9;top:6px}
+.lane span{position:absolute;top:-9px;left:0;width:28px;height:28px;border-radius:50%;background:var(--sun);border:3px solid var(--ink);transition:left .5s}
+.card{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:18px;margin-bottom:14px}
+.hero{text-align:center}.hero svg{width:150px;height:150px}
+.who{display:inline-block;background:var(--soft);border-radius:12px;padding:6px 14px;font-weight:800;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.pos{text-align:left;padding:14px;display:block}.pos strong{display:block;font:800 1.2rem var(--head)}.pos small{color:var(--mute);font-weight:700}
+.pos em{font-style:normal;float:right;color:var(--grass)}
+.flip{min-height:170px;white-space:normal;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;text-align:center}
+.flip .ic{font-size:2.6rem}.flip.on{background:var(--soft)}.flip p{font-weight:700;font-size:.95rem;margin:0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.stage{background:linear-gradient(#dff1ff 72%,#9fd8b4 72%);border-radius:14px;display:block;width:100%;max-width:340px;margin:8px auto}
+.big{font:800 3.2rem var(--head);font-variant-numeric:tabular-nums;text-align:center}
+.heart{font-size:5rem;text-align:center;display:block;line-height:1.2}
+@keyframes beat{15%{transform:scale(1.25)}30%{transform:scale(1)}}
+.opts{display:grid;gap:9px}.opts button{text-align:left}
+.ok{background:var(--ok)!important;border-color:var(--grass)!important;opacity:1!important}
+.no{background:var(--no)!important;border-color:var(--track)!important;opacity:1!important}
+.fb{min-height:3em;font-weight:800;margin-top:10px}
+.mem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.mem button{min-height:92px;padding:6px;font-size:.9rem;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:2px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.lv{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:8px}.lv small{display:block;color:var(--mute)}
+footer{text-align:center;color:var(--mute);font-size:.9rem;font-weight:700;margin-top:24px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<div class="wrap">
+<header><b>Jagoan Bugar</b>
+<button id="bHome">🏠 Menu</button><button id="bSnd" aria-pressed="true">🔊 Suara</button></header>
+<div class="lane" role="img" id="lane"><i></i><span id="runner"></span></div>
+<main id="app"></main>
+<footer>Dibuat oleh Paryono, NIM 2501331<br>Media pembelajaran PJOK kelas IV SD: Kebugaran Jasmani</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), app=$('#app');
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let S={seen:{},stars:{}};
+try{S=Object.assign(S,JSON.parse(localStorage.getItem('jb')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('jb',JSON.stringify(S))}catch(e){}};
+let sound=true,ac;
+function beep(f,d=.14,t=0){if(!sound)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;g.gain.value=.12;o.connect(g);g.connect(ac.destination);o.start(ac.currentTime+t);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+t+d);o.stop(ac.currentTime+t+d)}catch(e){}}
+const good=()=>{beep(660);beep(880,.2,.12)}, bad=()=>beep(196,.3);
+let timers=[];const every=(f,ms)=>{const i=setInterval(f,ms);timers.push(i);return i};
+let raf=0;
+
+const MENU=[['kenal','💪','Mengenal Kebugaran','Apa dan mengapa'],['komponen','🧩','Komponen Kebugaran','7 kartu rahasia'],['gerak','🤸','Ayo Bergerak','Animasi dan hitung mundur'],['aman','🔥','Pemanasan dan Pendinginan','Berolahraga dengan aman'],['nadi','❤️','Denyut Nadiku','Hitung detak jantung'],['game','🎮','Lapangan Game','30 permainan'],['kuis','🧠','Kuis Juara','150 soal, 15 paket']];
+const mascot=`<svg viewBox="0 0 120 120" role="img" aria-label="Jago si Jantung"><path d="M60 98C20 72 12 50 20 34c9-17 31-16 40 0 9-16 31-17 40 0 8 16 0 38-40 64z" fill="#c8462c"/><path d="M27 34q33-14 66 0" stroke="#ffc531" stroke-width="9" fill="none"/><circle cx="46" cy="55" r="6" fill="#fff"/><circle cx="74" cy="55" r="6" fill="#fff"/><circle cx="47" cy="56" r="3" fill="#16324a"/><circle cx="73" cy="56" r="3" fill="#16324a"/><path d="M47 70q13 13 26 0" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M20 58L5 40M100 58l15-18M48 90l-10 24M72 90l10 24" stroke="#16324a" stroke-width="6" stroke-linecap="round"/></svg>`;
+
+const KOMP=[['🏋️','Kekuatan','Kemampuan otot menahan atau mengangkat beban.','Push-up dinding, tarik tambang'],['🏃','Daya Tahan','Kemampuan jantung, paru, dan otot bekerja lama tanpa cepat lelah.','Lari pelan, lompat tali'],['🧘','Kelenturan','Kemampuan sendi bergerak dengan leluasa.','Cium lutut, sikap kayang'],['⚡','Kecepatan','Kemampuan berpindah tempat dalam waktu singkat.','Lari cepat jarak pendek'],['🔀','Kelincahan','Kemampuan mengubah arah dengan cepat tanpa kehilangan keseimbangan.','Lari zig-zag, gobak sodor'],['🦩','Keseimbangan','Kemampuan menjaga tubuh agar tidak jatuh.','Berdiri satu kaki, engklek'],['🎯','Koordinasi','Kemampuan mata, tangan, dan kaki bekerja sama.','Lempar tangkap bola']];
+
+// pose: kepala, leher, pinggul, siku1, tangan1, siku2, tangan2, lutut1, kaki1, lutut2, kaki2
+const G=[
+['Lompat Bintang','Daya tahan dan koordinasi','Buka kaki sambil angkat tangan, lalu rapatkan kembali.',[[100,40],[100,58],[100,110],[82,82],[78,108],[118,82],[122,108],[92,142],[90,176],[108,142],[110,176]],[[100,40],[100,58],[100,108],[70,44],[82,16],[130,44],[118,16],[74,138],[56,174],[126,138],[144,174]],600],
+['Jongkok Berdiri','Kekuatan otot kaki','Punggung tegak, tekuk lutut seperti mau duduk, lalu berdiri.',[[96,38],[96,56],[96,108],[108,80],[124,94],[110,82],[128,96],[98,142],[96,176],[102,142],[102,176]],[[108,78],[104,94],[80,138],[126,100],[154,100],[126,104],[156,106],[120,142],[96,176],[124,144],[102,176]],1100],
+['Lari di Tempat','Daya tahan','Angkat lutut bergantian dan ayunkan tangan.',[[102,40],[100,58],[98,108],[120,80],[136,66],[82,84],[68,104],[130,112],[122,146],[94,142],[84,176]],[[102,40],[100,58],[98,108],[82,84],[68,104],[120,80],[136,66],[94,142],[84,176],[130,112],[122,146]],380],
+['Cium Lutut','Kelenturan','Kaki rapat, bungkukkan badan perlahan. Jangan dipaksa.',[[90,38],[90,56],[90,110],[94,82],[96,108],[98,82],[102,108],[90,142],[90,176],[96,142],[96,176]],[[132,122],[120,108],[80,108],[120,134],[118,158],[126,134],[126,158],[86,142],[90,176],[92,142],[96,176]],1800],
+['Berdiri Bangau','Keseimbangan','Berdiri dengan satu kaki, rentangkan tangan, tahan.',[[97,40],[97,58],[98,110],[70,66],[44,66],[126,66],[152,66],[96,142],[96,176],[130,122],[104,146]],[[103,40],[102,58],[100,110],[76,70],[50,76],[128,60],[154,54],[96,142],[96,176],[132,120],[106,144]],1400]
+];
+function figure(p){const l=(...i)=>`<polyline points="${i.map(k=>p[k].join(',')).join(' ')}"/>`;
+return `<g fill="none" stroke="#16324a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">${l(1,2)}${l(1,3,4)}${l(1,5,6)}${l(2,7,8)}${l(2,9,10)}</g><circle cx="${p[0][0]}" cy="${p[0][1]}" r="17" fill="#ffc531" stroke="#16324a" stroke-width="4"/>`}
+
+// Bank soal: soal|jawaban benar|pengecoh|pengecoh
+const PAKET=[
+['Mengenal Kebugaran',`Kebugaran jasmani adalah kemampuan tubuh untuk ...|beraktivitas tanpa cepat lelah|tidur sepanjang hari|menghafal pelajaran
+Ciri anak yang bugar adalah ...|bersemangat dan tidak mudah lelah|sering mengantuk di kelas|malas bergerak
+Salah satu manfaat bugar adalah ...|jantung dan paru lebih sehat|mudah jatuh sakit|cepat lelah
+Kebugaran jasmani dapat ditingkatkan dengan ...|latihan teratur|menonton televisi|duduk terus-menerus
+Agar bugar, latihan sebaiknya dilakukan ...|rutin|setahun sekali|hanya saat ada ujian
+Organ yang memompa darah ke seluruh tubuh adalah ...|jantung|lambung|telinga
+Organ untuk bernapas adalah ...|paru-paru|ginjal|hati
+Saat olahraga, napas menjadi lebih cepat karena tubuh ...|butuh lebih banyak oksigen|ingin tidur|sedang lapar saja
+Anak yang jarang bergerak cenderung ...|mudah lelah|makin kuat|makin lincah
+Pelajaran sekolah yang melatih kebugaran adalah ...|PJOK|Matematika|Bahasa Indonesia`],
+['Kekuatan',`Kekuatan adalah kemampuan otot untuk ...|menahan atau mengangkat beban|melihat jauh|mendengar suara
+Push-up terutama melatih otot ...|lengan dan dada|telinga|jari kaki
+Sit-up terutama melatih otot ...|perut|leher saja|telapak tangan
+Jongkok berdiri melatih kekuatan otot ...|kaki|mata|lidah
+Tarik tambang terutama melatih ...|kekuatan|kelenturan|keseimbangan
+Back-up melatih kekuatan otot ...|punggung|pipi|pergelangan kaki saja
+Bergelantung di palang melatih kekuatan ...|lengan dan genggaman|hidung|lutut saja
+Untuk pemula, push-up dapat dibuat lebih ringan dengan ...|bertumpu pada dinding|memakai satu jari|melompat
+Saat push-up, posisi badan sebaiknya ...|lurus|melengkung sekali|miring
+Angkat beban untuk anak SD sebaiknya ...|memakai beban tubuh sendiri dengan bimbingan|seberat mungkin|dilakukan tanpa pengawasan`],
+['Daya Tahan',`Daya tahan adalah kemampuan untuk ...|bergerak lama tanpa cepat lelah|mengangkat sekali saja|berdiri diam sebentar
+Latihan daya tahan yang tepat adalah ...|lari pelan beberapa menit|tidur siang|menggambar
+Lompat tali secara terus-menerus melatih ...|daya tahan|pendengaran|penglihatan
+Bersepeda santai cukup lama melatih ...|daya tahan|kelenturan jari|daya ingat saja
+Daya tahan berkaitan erat dengan kerja ...|jantung dan paru|kuku dan rambut|gigi dan lidah
+Saat lari jarak jauh, sebaiknya kita ...|menjaga kecepatan tetap|berlari sekencangnya sejak awal|menahan napas
+Berenang jarak jauh terutama melatih ...|daya tahan|keseimbangan lidah|genggaman
+Jika napas sangat sesak saat berlari, kita harus ...|berhenti dan memberi tahu guru|mempercepat lari|diam saja sambil berlari
+Anak dengan daya tahan baik akan ...|tidak cepat ngos-ngosan|langsung pingsan|selalu mengantuk
+Contoh permainan yang membuat terus bergerak adalah ...|kejar-kejaran|catur|teka-teki silang`],
+['Kelenturan',`Kelenturan adalah kemampuan sendi untuk ...|bergerak dengan leluasa|mengangkat beban berat|berlari cepat
+Cium lutut melatih ...|kelenturan|kecepatan|daya tahan
+Sikap kayang melatih kelenturan ...|punggung|hidung|jari kaki saja
+Saat meregangkan otot, gerakan sebaiknya ...|perlahan|disentak keras|dilakukan sambil bercanda
+Jika terasa sakit saat peregangan, kita harus ...|mengurangi atau berhenti|memaksa lebih jauh|meminta teman mendorong
+Manfaat tubuh yang lentur adalah ...|tidak mudah cedera|cepat kenyang|cepat mengantuk
+Gerakan memutar pinggang melatih kelenturan ...|pinggang|telinga|gigi
+Saat cium lutut, lutut sebaiknya ...|diluruskan tanpa dipaksa|ditekuk penuh|diangkat tinggi
+Senam lantai banyak membutuhkan ...|kelenturan|suara keras|penciuman
+Peregangan paling aman dilakukan setelah ...|tubuh mulai hangat|bangun tidur dengan sentakan|makan sangat banyak`],
+['Kecepatan',`Kecepatan adalah kemampuan untuk ...|berpindah dalam waktu singkat|bertahan sangat lama|diam seimbang
+Lari 30 meter secepatnya melatih ...|kecepatan|kelenturan|keseimbangan
+Alat untuk mengukur waktu lari adalah ...|stopwatch|penggaris|timbangan
+Pelari tercepat adalah yang waktunya ...|paling sedikit|paling banyak|sama dengan nol langkah
+Ani berlari 6 detik dan Budi 8 detik pada jarak sama. Yang lebih cepat ...|Ani|Budi|sama cepat
+Saat lari cepat, pandangan sebaiknya ...|ke depan|ke belakang|ke atas
+Ayunan tangan saat berlari berguna untuk ...|membantu dorongan dan keseimbangan|membuat lambat|menutup wajah
+Aba-aba lari yang umum adalah ...|bersedia, siap, ya|duduk, tidur, bangun|satu, selesai
+Sebelum lari cepat kita harus ...|pemanasan|duduk diam lama|menahan napas
+Lintasan lari harus ...|bebas dari batu dan benda tajam|licin|penuh genangan`],
+['Kelincahan',`Kelincahan adalah kemampuan untuk ...|mengubah arah dengan cepat dan terkendali|mengangkat beban|tidur cepat
+Lari zig-zag melatih ...|kelincahan|kekuatan genggaman|pendengaran
+Gobak sodor terutama melatih ...|kelincahan|kelenturan leher|daya cium
+Lari bolak-balik melatih ...|kelincahan|kelenturan punggung|penglihatan warna
+Alat yang cocok untuk rintangan lari zig-zag adalah ...|kerucut|pecahan kaca|batu tajam
+Dalam permainan kucing dan tikus, tikus harus ...|gesit menghindar|diam di tempat|menutup mata
+Saat mengubah arah, lutut sebaiknya ...|sedikit ditekuk|terkunci kaku|disilangkan
+Anak yang lincah mampu ...|menghindar tanpa mudah jatuh|berdiri diam saja|selalu bertabrakan
+Permainan benteng melatih ...|kelincahan dan kecepatan|menulis|menyanyi
+Lapangan untuk latihan kelincahan sebaiknya ...|rata dan tidak licin|berlubang|basah berminyak`],
+['Keseimbangan',`Keseimbangan adalah kemampuan untuk ...|menjaga tubuh agar tidak jatuh|berlari paling cepat|mengangkat beban
+Berdiri satu kaki melatih ...|keseimbangan|kecepatan|daya tahan
+Berjalan di atas garis lurus melatih ...|keseimbangan|kekuatan lengan|pendengaran
+Permainan engklek terutama melatih ...|keseimbangan|kelenturan jari|kekuatan genggaman
+Saat berdiri satu kaki, tangan sebaiknya ...|direntangkan|dimasukkan ke saku|diikat
+Agar lebih seimbang, pandangan diarahkan ke ...|satu titik di depan|segala arah|belakang
+Sikap kapal terbang melatih ...|keseimbangan|kecepatan|penciuman
+Latihan yang lebih menantang daripada berdiri satu kaki biasa adalah ...|berdiri satu kaki dengan mata tertutup dan diawasi|duduk di kursi|berbaring
+Egrang membutuhkan ...|keseimbangan yang baik|suara merdu|tulisan rapi
+Bagian tubuh yang menjadi tumpuan saat berdiri adalah ...|kaki|rambut|bahu`],
+['Koordinasi',`Koordinasi adalah kemampuan untuk ...|menggerakkan anggota tubuh secara selaras|menahan lapar|tidur nyenyak
+Lempar tangkap bola melatih koordinasi ...|mata dan tangan|hidung dan lidah|rambut dan kuku
+Menggiring bola dengan kaki melatih koordinasi ...|mata dan kaki|telinga dan hidung|mulut dan perut
+Memantulkan bola basket melatih ...|koordinasi mata dan tangan|kelenturan leher|daya tahan suara
+Senam irama membutuhkan koordinasi gerak dengan ...|irama musik|warna baju|bau bunga
+Saat menangkap bola, mata harus ...|melihat arah bola|ditutup|melihat ke tanah
+Permainan bola bekel melatih ...|koordinasi mata dan tangan|kekuatan kaki saja|daya tahan lari
+Lompat bintang membutuhkan gerak ... yang selaras|tangan dan kaki|mata dan gigi|telinga dan hidung
+Memukul bola kasti membutuhkan ...|koordinasi yang baik|suara keras|tidur panjang
+Latihan koordinasi sebaiknya dimulai dari gerak yang ...|mudah lalu makin sulit|paling sulit|sembarangan`],
+['Pemanasan',`Pemanasan dilakukan ...|sebelum latihan inti|sesudah pulang ke rumah|saat tidur
+Tujuan pemanasan adalah ...|menyiapkan tubuh dan mencegah cedera|membuat tubuh dingin|membuat mengantuk
+Contoh gerakan pemanasan adalah ...|memutar lengan|berbaring diam|menulis
+Lama pemanasan yang baik sekitar ...|5 sampai 10 menit|1 detik|3 jam
+Pemanasan sebaiknya dimulai dengan gerakan ...|ringan|paling berat|melompat dari tempat tinggi
+Setelah pemanasan, tubuh terasa ...|lebih hangat|kaku|menggigil
+Sebelum pemanasan, sebaiknya kita ...|berbaris dan berdoa|berebut bola|berlari ke luar sekolah
+Jika langsung berlari kencang tanpa pemanasan, kita mudah ...|cedera|menjadi pandai|menjadi tinggi
+Peregangan leher dilakukan dengan ...|perlahan|sentakan kuat|bantuan tarikan teman
+Jalan cepat sebelum berlari termasuk ...|pemanasan|pendinginan akhir|istirahat tidur`],
+['Pendinginan',`Pendinginan dilakukan ...|setelah latihan inti|sebelum berbaris|saat bangun tidur
+Tujuan pendinginan adalah ...|menurunkan denyut nadi perlahan|menaikkan kecepatan lari|menambah keringat sebanyak-banyaknya
+Contoh pendinginan adalah ...|berjalan santai|lari sprint|lompat tinggi
+Saat pendinginan, napas sebaiknya ...|dalam dan teratur|ditahan lama|dibuat tersengal
+Sesudah berolahraga, baju basah sebaiknya ...|diganti|dipakai sampai malam|dipakai untuk tidur
+Sesudah berolahraga, kita sebaiknya minum ...|air putih secukupnya|minuman bersoda sebanyak-banyaknya|tidak minum sama sekali
+Peregangan ringan saat pendinginan membantu otot ...|lebih rileks|makin tegang|menjadi keras seperti batu
+Setelah olahraga, tangan sebaiknya ...|dicuci dengan sabun|dibiarkan kotor|diusap ke wajah teman
+Urutan olahraga yang benar adalah ...|pemanasan, inti, pendinginan|inti, pendinginan, pemanasan|pendinginan, inti, pemanasan
+Berhenti mendadak sesudah lari kencang dapat membuat ...|pusing|tubuh bertambah tinggi|nilai naik`],
+['Denyut Nadi',`Denyut nadi dapat diraba di ...|pergelangan tangan|rambut|kuku
+Selain pergelangan tangan, nadi dapat diraba di ...|leher|gigi|ujung rambut
+Jari yang dipakai meraba nadi adalah ...|telunjuk dan tengah|ibu jari kaki|semua jari sambil ditekan keras
+Sesudah berlari, denyut nadi biasanya ...|lebih cepat|berhenti|lebih lambat
+Saat tidur, denyut nadi biasanya ...|lebih lambat|paling cepat|tidak ada
+Dalam 10 detik ada 12 denyut. Dalam 1 menit ada ...|72 denyut|22 denyut|120 denyut
+Dalam 10 detik ada 15 denyut. Dalam 1 menit ada ...|90 denyut|25 denyut|150 denyut
+Dalam 10 detik ada 20 denyut. Dalam 1 menit ada ...|120 denyut|30 denyut|200 denyut
+Jika menghitung 30 detik, hasilnya dikalikan ...|2|6|10
+Jika menghitung 15 detik, hasilnya dikalikan ...|4|2|15`],
+['Aman Berolahraga',`Sepatu olahraga berguna untuk ...|melindungi kaki|membuat kaki sakit|menambah lapar
+Pakaian olahraga sebaiknya ...|nyaman dan menyerap keringat|sangat sempit|tebal seperti selimut
+Jika merasa pusing saat olahraga, kita harus ...|berhenti dan melapor kepada guru|terus bermain|berlari lebih cepat
+Jika teman terjatuh, kita sebaiknya ...|berhenti dan memanggil guru|menertawakannya|melanjutkan permainan
+Sebelum bermain, lapangan perlu diperiksa agar ...|bebas dari benda berbahaya|penuh batu|makin licin
+Saat cuaca sangat panas, latihan sebaiknya ...|di tempat teduh dan sering minum|di bawah terik tanpa minum|memakai jaket tebal
+Saat hujan petir, kegiatan di lapangan sebaiknya ...|dihentikan|dilanjutkan|dipindah ke bawah pohon
+Alat olahraga sesudah dipakai sebaiknya ...|dikembalikan ke tempatnya|ditinggal di lapangan|dilempar
+Aturan permainan harus ...|dipatuhi|dilanggar|diubah sendiri saat bermain
+Saat badan sedang demam, kita sebaiknya ...|beristirahat|ikut lomba lari|berenang lama`],
+['Gizi dan Minum',`Makanan sumber tenaga utama adalah ...|nasi|air putih|garam
+Zat yang membantu membangun otot adalah ...|protein|pewarna|pengawet
+Contoh sumber protein adalah ...|ikan dan telur|permen|kerupuk
+Buah dan sayur banyak mengandung ...|vitamin|batu|plastik
+Susu baik untuk tulang karena mengandung ...|kalsium|soda|pewarna
+Minum air saat olahraga berguna untuk ...|mengganti cairan yang hilang|membuat mengantuk|menghilangkan tulang
+Sarapan sebelum ke sekolah membuat kita ...|punya tenaga untuk beraktivitas|pasti sakit|tidak bisa bergerak
+Berolahraga sesaat setelah makan sangat kenyang dapat menyebabkan ...|sakit perut|otot bertambah seketika|mata makin tajam
+Jajanan yang lebih sehat adalah ...|buah segar|minuman sangat manis|makanan berdebu
+Minuman terbaik untuk sehari-hari adalah ...|air putih|minuman bersoda|sirup pekat`],
+['Kebiasaan Sehat',`Anak sebaiknya aktif bergerak setiap hari sekitar ...|60 menit|2 menit|10 jam
+Anak usia 9 sampai 12 tahun sebaiknya tidur sekitar ...|9 sampai 12 jam|2 sampai 3 jam|18 sampai 20 jam
+Begadang membuat tubuh ...|lemas keesokan harinya|makin bugar|makin lincah
+Terlalu lama bermain gawai membuat kita ...|kurang bergerak|makin kuat ototnya|makin lentur
+Kebiasaan yang baik di rumah adalah ...|membantu orang tua sambil bergerak|berbaring sepanjang hari|makan sambil berbaring
+Berjalan kaki ke sekolah yang dekat dan aman termasuk ...|aktivitas jasmani|istirahat|tidur
+Mandi setelah berolahraga berguna untuk ...|menjaga kebersihan tubuh|menambah debu|membuat kotor
+Kuku yang panjang saat bermain dapat ...|melukai teman|menambah kecepatan|membuat lentur
+Duduk sangat lama sebaiknya diselingi ...|berdiri dan meregang|duduk lebih lama|menahan napas
+Sikap duduk yang baik adalah ...|punggung tegak|membungkuk terus|kepala menempel meja`],
+['Permainan dan Sportivitas',`Sikap sportif berarti ...|mau menerima menang dan kalah|curang agar menang|marah saat kalah
+Jika tim kita kalah, sebaiknya kita ...|memberi selamat kepada pemenang|merusak alat|menyalahkan teman
+Kerja sama dalam tim membuat permainan ...|lebih kompak|berantakan|tidak bisa dimulai
+Teman yang belum bisa melakukan gerakan sebaiknya ...|disemangati dan dibantu|diejek|ditinggalkan
+Permainan tradisional yang banyak berlari adalah ...|gobak sodor|congklak|bekel sambil duduk
+Lompat tali terutama melatih daya tahan dan ...|koordinasi|penciuman|pendengaran
+Balap karung melatih ...|keseimbangan dan kekuatan kaki|menulis|membaca
+Sebelum bertanding kita sebaiknya ...|memahami aturan|mengejek lawan|datang tanpa pemanasan
+Wasit bertugas ...|memimpin dan menegakkan aturan|membantu satu tim curang|menonton sambil tidur
+Permainan tradisional perlu kita ...|lestarikan|lupakan|larang`]
+];
+// Tebak Komponen: aktivitas|komponen (8 per level)
+const TEBAK=['Tarik tambang|Kekuatan;Lari pelan 10 menit|Daya Tahan;Cium lutut|Kelenturan;Lari 30 meter|Kecepatan;Lari zig-zag|Kelincahan;Berdiri satu kaki|Keseimbangan;Lempar tangkap bola|Koordinasi;Sikap kayang|Kelenturan',
+'Push-up dinding|Kekuatan;Bersepeda santai 15 menit|Daya Tahan;Memutar pinggang|Kelenturan;Lomba lari cepat|Kecepatan;Gobak sodor|Kelincahan;Sikap kapal terbang|Keseimbangan;Memantulkan bola|Koordinasi;Sit-up|Kekuatan',
+'Jongkok berdiri|Kekuatan;Berenang jarak jauh|Daya Tahan;Mencium ujung kaki|Kelenturan;Sprint pendek|Kecepatan;Lari bolak-balik|Kelincahan;Berjalan di atas garis|Keseimbangan;Menggiring bola|Koordinasi;Lompat tali lama|Daya Tahan',
+'Bergelantung di palang|Kekuatan;Jalan jauh tanpa henti|Daya Tahan;Meregangkan bahu|Kelenturan;Berlari secepatnya ke garis akhir|Kecepatan;Menghindar dalam permainan benteng|Kelincahan;Berjalan memakai egrang|Keseimbangan;Bermain bola bekel|Koordinasi;Back-up|Kekuatan',
+'Mendorong teman berpasangan|Kekuatan;Senam aerobik 15 menit|Daya Tahan;Sikap split|Kelenturan;Lari estafet jarak pendek|Kecepatan;Melewati rintangan berkelok|Kelincahan;Engklek berhenti satu kaki|Keseimbangan;Memukul bola kasti|Koordinasi;Menahan posisi papan|Kekuatan'];
+// Benar atau Salah: pernyataan|B atau S
+const BS=['Pemanasan dilakukan sebelum latihan inti|B;Kalau pusing kita harus terus berlari|S;Denyut nadi makin cepat setelah berlari|B;Begadang membuat tubuh makin bugar|S;Gobak sodor melatih kelincahan|B;Saat berkeringat kita tidak perlu minum|S;Pendinginan dilakukan setelah latihan|B;Cium lutut melatih kecepatan|S',
+'Jantung bertugas memompa darah|B;Push-up melatih kekuatan lengan|B;Peregangan harus disentak keras|S;Sarapan memberi tenaga|B;Sepatu olahraga melindungi kaki|B;Curang adalah sikap sportif|S;Berdiri satu kaki melatih keseimbangan|B;Anak cukup tidur 3 jam|S',
+'Lari zig-zag melatih kelincahan|B;Nadi dapat diraba di rambut|S;Buah mengandung vitamin|B;Langsung lari kencang tanpa pemanasan itu aman|S;Lompat tali dapat melatih daya tahan|B;Demam tinggi tetap harus ikut lomba|S;Koordinasi membuat gerak selaras|B;Minuman bersoda adalah minuman terbaik|S',
+'10 detik ada 13 denyut berarti 78 per menit|B;Kelenturan berkaitan dengan gerak sendi|B;Berlari di lantai licin itu aman|S;Jalan santai cocok untuk pendinginan|B;Pelari tercepat punya waktu paling lama|S;Ikan dan telur sumber protein|B;Bermain gawai seharian melatih daya tahan|S;Teman yang jatuh harus ditolong|B',
+'Daya tahan berkaitan dengan jantung dan paru|B;Saat tidur nadi paling cepat|S;Susu mengandung kalsium|B;Alat olahraga boleh ditinggal di lapangan|S;Engklek melatih keseimbangan|B;Kita dilarang berdoa sebelum olahraga|S;Aktif 60 menit sehari baik untuk anak|B;Sit-up terutama melatih otot telinga|S'];
+// Urutkan: judul|langkah berurutan
+const URUT=[['Urutan pelajaran PJOK',['Berbaris dan berdoa','Pemanasan','Latihan inti','Pendinginan','Berdoa penutup']],
+['Menghitung denyut nadi',['Duduk dan tenang','Letakkan dua jari di pergelangan','Hitung selama 10 detik','Kalikan hasilnya dengan 6','Catat hasilnya']],
+['Lompat tali yang aman',['Pakai sepatu olahraga','Periksa tempat bermain','Lakukan pemanasan','Mulai melompat pelan','Pendinginan']],
+['Lari cepat',['Berdiri di garis awal','Dengar aba-aba bersedia','Dengar aba-aba siap','Berlari saat aba-aba ya','Melewati garis akhir']],
+['Jika teman cedera',['Hentikan permainan','Panggil guru','Jangan pindahkan teman sembarangan','Beri ruang agar tidak berkerumun','Ceritakan kejadiannya kepada guru']]];
+// Kartu Ingatan: pasangan
+const INGAT=['🏃|Daya Tahan;🧘|Kelenturan;🦩|Keseimbangan;⚡|Kecepatan',
+'🏋️|Kekuatan;🔀|Kelincahan;🎯|Koordinasi;❤️|Jantung;💧|Minum',
+'Cium lutut|Kelenturan;Push-up|Kekuatan;Lari zig-zag|Kelincahan;Satu kaki|Keseimbangan;Sprint|Kecepatan;Lompat tali|Daya Tahan',
+'🍚|Tenaga;🐟|Protein;🍎|Vitamin;🥛|Kalsium;💧|Cairan;😴|Istirahat',
+'10 × 6|60;11 × 6|66;12 × 6|72;13 × 6|78;14 × 6|84;15 × 6|90'];
+// Susun Kata: KATA|petunjuk
+const KATA=['SEHAT|Tidak sakit;BUGAR|Segar dan tidak mudah lelah;OTOT|Bagian tubuh untuk menggerakkan badan;LARI|Gerak cepat dengan kaki;NADI|Denyut di pergelangan tangan',
+'LENTUR|Sendi leluasa bergerak;LINCAH|Gesit mengubah arah;CEPAT|Waktunya singkat;KUAT|Mampu menahan beban;BOLA|Bisa dilempar dan ditangkap',
+'JANTUNG|Pemompa darah;NAPAS|Menghirup dan mengembuskan udara;TULANG|Rangka tubuh;SENDI|Pertemuan antar tulang;KERINGAT|Keluar saat tubuh panas',
+'PEMANASAN|Dilakukan sebelum latihan inti;SENAM|Olahraga sering diiringi musik;ENGKLEK|Melompat di kotak dengan satu kaki;PROTEIN|Zat pembangun otot;ISTIRAHAT|Memulihkan tenaga',
+'KESEIMBANGAN|Tidak mudah jatuh;KELINCAHAN|Kemampuan gesit;KOORDINASI|Gerak selaras;KEKUATAN|Kemampuan otot;SPORTIF|Jujur dan menerima hasil'];
+// Pilah Cepat: judul, keranjang A, isi A, keranjang B, isi B
+const PILAH=[['Kebiasaan','Sehat','Sarapan;Tidur cukup;Minum air putih;Aktif bergerak','Kurang sehat','Begadang;Malas bergerak;Jajan sembarangan;Tidak sarapan'],
+['Keselamatan','Aman','Pakai sepatu;Pemanasan;Lapangan rata;Ikuti aturan','Berbahaya','Lantai licin;Mendorong teman;Ada pecahan kaca;Bermain saat petir'],
+['Komponen','Kelenturan','Cium lutut;Sikap kayang;Sikap split;Memutar pinggang','Kekuatan','Push-up;Sit-up;Tarik tambang;Bergelantung'],
+['Komponen','Kelincahan','Lari zig-zag;Lari bolak-balik;Gobak sodor;Kucing dan tikus','Keseimbangan','Berdiri satu kaki;Sikap kapal terbang;Jalan di garis;Jalan dengan egrang'],
+['Sikap bermain','Sportif','Jujur;Memberi selamat;Membantu teman;Mematuhi wasit','Tidak sportif','Curang;Mengejek lawan;Marah saat kalah;Menyalahkan teman']];
+
+function lane(){const n=MENU.filter(m=>S.seen[m[0]]).length,pc=n/MENU.length*100;$('#runner').style.left=`calc(${pc}% - ${28*pc/100}px)`;$('#lane').setAttribute('aria-label',`Kemajuan belajar: ${n} dari ${MENU.length} pos`)}
+const star=k=>'⭐'.repeat(S.stars[k]||0);
+function award(k,n){S.stars[k]=Math.max(S.stars[k]||0,n);save()}
+const next=(id,t)=>`<button class="main" data-go="${id}">Lanjut: ${t} ▶</button>`;
+
+const V={
+menu(){app.innerHTML=`<div class="card hero">${mascot}<h1>Ayo Jadi Jagoan Bugar!</h1><p>Halo, teman-teman! Aku <b>Jago si Jantung</b>. Yuk, selesaikan tujuh pos latihan bersamaku.</p><div class="who">Kebugaran Jasmani · PJOK Kelas IV</div><br><button class="main" data-go="kenal">Mulai Belajar 🚀</button></div>
+<div class="card"><h3>Tujuan belajarku</h3><p>Aku dapat menyebutkan komponen kebugaran jasmani, mempraktikkan latihannya dengan aman, dan menghitung denyut nadiku.</p></div>
+<h2>Peta pos latihan</h2><div class="grid">${MENU.map((m,i)=>`<button class="pos" data-go="${m[0]}"><em>${S.seen[m[0]]?'✔':''}</em><small>Pos ${i+1}</small><strong>${m[1]} ${m[2]}</strong><small>${m[3]}</small></button>`).join('')}</div>`},
+kenal(){app.innerHTML=`<h2>Mengenal Kebugaran Jasmani</h2><div class="card"><p><b>Kebugaran jasmani</b> adalah kemampuan tubuh untuk melakukan kegiatan sehari-hari tanpa merasa terlalu lelah, dan masih punya tenaga untuk kegiatan lain.</p><p>Contoh: Sinta berjalan ke sekolah, belajar, lalu pulang dan masih kuat membantu ibu menyapu.</p></div>
+<div class="card"><h3>Manfaatnya</h3><p>❤️ Jantung dan paru lebih sehat<br>🦴 Otot dan tulang lebih kuat<br>📚 Lebih semangat dan mudah berkonsentrasi<br>😴 Tidur lebih nyenyak<br>😊 Perasaan lebih gembira</p></div>
+<div class="card"><h3>Kebiasaan si Jagoan</h3><p>Bergerak aktif sekitar 60 menit setiap hari, makan bergizi seimbang, minum air yang cukup, dan tidur 9 sampai 12 jam.</p></div>${next('komponen','Komponen')}`},
+komponen(){app.innerHTML=`<h2>Komponen Kebugaran</h2><p>Ketuk kartu untuk membuka rahasianya.</p><div class="grid">${KOMP.map((k,i)=>`<button class="flip" data-i="${i}"><span class="ic">${k[0]}</span><h3>${k[1]}</h3></button>`).join('')}</div><p></p>${next('gerak','Ayo Bergerak')}`;
+app.querySelectorAll('.flip').forEach(b=>b.onclick=()=>{const k=KOMP[b.dataset.i],on=b.classList.toggle('on');beep(520,.08);b.innerHTML=on?`<h3>${k[1]}</h3><p>${k[2]}</p><p>Latihan: ${k[3]}</p>`:`<span class="ic">${k[0]}</span><h3>${k[1]}</h3>`})},
+gerak(){let g=0,left=30,run=false,t0=performance.now();app.innerHTML=`<h2>Ayo Bergerak</h2><p>Pilih gerakan, lihat animasinya, lalu tirukan. Pastikan ada ruang yang cukup di sekitarmu.</p><div class="row">${G.map((x,i)=>`<button data-g="${i}">${x[0]}</button>`).join('')}</div>
+<div class="card" style="margin-top:12px"><h3 id="gn"></h3><p id="gd"></p><svg class="stage" viewBox="0 0 200 200" id="stg" role="img" aria-label="Animasi gerakan"></svg><div class="big" id="clk">30</div><div class="row" style="justify-content:center"><button class="main" id="go">▶ Mulai 30 detik</button></div></div>${next('aman','Pemanasan')}`;
+const pick=i=>{g=i;left=30;run=false;$('#clk').textContent=30;$('#go').textContent='▶ Mulai 30 detik';$('#gn').textContent=G[i][0]+' ('+G[i][1]+')';$('#gd').textContent=G[i][2];app.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('ok',+b.dataset.g===i))};
+app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>pick(+b.dataset.g));
+$('#go').onclick=()=>{if(left<=0)left=30;run=!run;$('#clk').textContent=left;$('#go').textContent=run?'⏸ Jeda':'▶ Lanjut';beep(700)};
+every(()=>{if(!run)return;left--;$('#clk').textContent=left;if(left<=0){run=false;good();$('#clk').textContent='Hebat! 🎉';$('#go').textContent='🔄 Ulangi'}},1000);
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const draw=t=>{const x=G[g],w=still&&!run?1:(1-Math.cos((t-t0)/x[5]*Math.PI))/2;$('#stg').innerHTML=figure(x[3].map((p,i)=>p.map((v,j)=>Math.round(v+(x[4][i][j]-v)*w))));raf=requestAnimationFrame(draw)};pick(0);raf=requestAnimationFrame(draw)},
+aman(){app.innerHTML=`<h2>Pemanasan, Inti, Pendinginan</h2>
+<div class="card"><h3>1. Pemanasan (5–10 menit)</h3><p>Jalan cepat, lari pelan, memutar lengan, dan meregangkan kaki. Gunanya menyiapkan otot dan mencegah cedera.</p></div>
+<div class="card"><h3>2. Latihan inti</h3><p>Latihan utama atau permainan, misalnya lompat tali, gobak sodor, atau lari zig-zag.</p></div>
+<div class="card"><h3>3. Pendinginan (5 menit)</h3><p>Berjalan santai, menarik napas dalam, dan peregangan ringan agar denyut nadi turun perlahan.</p></div>
+<div class="card" style="background:var(--soft)"><h3>Ingat!</h3><p>Pakai sepatu dan pakaian olahraga, minum air, dan ikuti arahan guru. Kalau pusing, sesak, atau sakit, <b>berhenti</b> dan beri tahu guru.</p></div>${next('nadi','Denyut Nadi')}`},
+nadi(){let n=0,left=0;app.innerHTML=`<h2>Denyut Nadiku</h2><div class="card"><p>Letakkan jari telunjuk dan jari tengah di pergelangan tangan bagian dalam, di bawah ibu jari. Tekan <b>Mulai</b>, lalu hitung denyutmu selama 10 detik.</p>
+<div class="big" id="sec">10</div><div class="row" style="justify-content:center"><button class="main" id="st">▶ Mulai</button></div>
+<p style="margin-top:14px"><label for="cnt"><b>Jumlah denyut dalam 10 detik:</b></label><br><input id="cnt" type="number" inputmode="numeric" min="5" max="40" style="font:800 1.3rem var(--body);width:110px;padding:8px;border:2px solid var(--line);border-radius:12px"> <button id="hit">Hitung</button></p>
+<span class="heart" id="ht">❤️</span><div class="fb" id="hasil" aria-live="polite"></div></div>
+<div class="card"><p>Coba hitung dua kali: saat <b>istirahat</b> dan setelah <b>lompat bintang</b>. Mana yang lebih cepat?</p></div>${next('game','Game')}`;
+$('#st').onclick=()=>{left=10;$('#sec').textContent=10;beep(880)};
+every(()=>{if(left>0){left--;$('#sec').textContent=left;if(!left){good();$('#sec').textContent='Stop!'}}},1000);
+$('#hit').onclick=()=>{const v=+$('#cnt').value;if(!(v>=5&&v<=40)){$('#hasil').textContent='Isi angka antara 5 dan 40, lalu tekan Hitung.';return}const b=v*6;$('#ht').style.animation=`beat ${60/b}s infinite`;$('#hasil').textContent=`${v} × 6 = ${b} denyut per menit. Saat istirahat, anak seusiamu umumnya sekitar 70 sampai 110. Setelah bergerak wajar kalau lebih cepat.`}},
+game(){const tot=Object.entries(S.stars).filter(([k])=>k[0]==='g').reduce((n,[,v])=>n+v,0);app.innerHTML=`<h2>Lapangan Game</h2><p>6 jenis permainan, masing-masing 5 level, jadi ada 30 permainan. ⭐ ${tot} dari 90 bintang terkumpul.</p>${JENIS.map(([t,ic,nm])=>`<div class="card"><h3>${ic} ${nm}</h3><div class="lv">${[0,1,2,3,4].map(n=>`<button data-go="${t}-${n}">Level ${n+1}<small>${star(t+'-'+n)||'☆☆☆'}</small></button>`).join('')}</div></div>`).join('')}${next('kuis','Kuis Juara')}`},
+kuis(){const tot=Object.entries(S.stars).filter(([k])=>k[0]==='q').reduce((n,[,v])=>n+v,0);app.innerHTML=`<h2>Kuis Juara</h2><p>150 soal dalam 15 paket. ⭐ ${tot} dari 45 bintang terkumpul.</p><p><button class="main" data-go="acak">🎲 Kuis Acak 10 Soal</button></p><div class="grid">${PAKET.map((p,i)=>`<button class="pos" data-go="q-${i}"><small>Paket ${i+1}</small><strong>${p[0]}</strong><small>${star('q-'+i)||'Belum dikerjakan'}</small></button>`).join('')}</div>`},
+acak(){rounds('acak','Kuis Acak',shuffle(PAKET.flatMap((p,i)=>soal(i))).slice(0,10),'kuis')}
+};
+const JENIS=[['g1','🧩','Tebak Komponen'],['g2','✅','Benar atau Salah'],['g3','🔢','Urutkan Langkah'],['g4','🃏','Kartu Ingatan'],['g5','🔤','Susun Kata'],['g6','🧺','Pilah Cepat']];
+const pairs=s=>s.split(';').map(x=>x.split('|'));
+const soal=i=>PAKET[i][1].split('\n').map(l=>{const [q,a,b,c]=l.split('|');return {q,a,o:shuffle([a,b,c]),w:`Jawaban: ${a}.`}});
+const stars=err=>err===0?3:err<=2?2:1;
+function selesai(key,s){const [t,n]=key.split('-');award(key,s);good();app.innerHTML=`<div class="card hero">${mascot}<h2>Level selesai!</h2><div class="big">${'⭐'.repeat(s)}</div><div class="row" style="justify-content:center">${+n<4?`<button class="main" data-go="${t}-${+n+1}">Level Berikutnya ▶</button>`:''}<button data-go="${key}" id="ulang">Ulangi</button><button data-go="game">Daftar Game</button></div></div>`;$('#ulang').onclick=e=>{e.stopPropagation();go(key)}}
+const kepala=(key,i)=>`<h2>${JENIS.find(j=>j[0]===key.split('-')[0])[2]}: Level ${i+1}</h2>`;
+const balik=`<button data-go="game">Daftar Game</button>`;
+const GAME={
+g1(k,n){rounds(k,`Tebak Komponen: Level ${n+1}`,shuffle(pairs(TEBAK[n])).map(([q,a])=>({q:`"${q}" melatih ...`,a,o:shuffle([a,...shuffle(KOMP.map(x=>x[1]).filter(x=>x!==a)).slice(0,2)]),w:`Jawaban: ${a}.`})),'game')},
+g2(k,n){rounds(k,`Benar atau Salah: Level ${n+1}`,shuffle(pairs(BS[n])).map(([q,t])=>({q:q+'.',a:t==='B'?'Benar':'Salah',o:['Benar','Salah'],w:''})),'game')},
+g3(k,n){const [judul,u]=URUT[n];let i=0,err=0;app.innerHTML=`${kepala(k,n)}<div class="card"><h3>${judul}</h3><p>Ketuk dari langkah pertama sampai terakhir.</p><div class="opts">${shuffle(u).map(x=>`<button>${x}</button>`).join('')}</div><div class="fb" id="fb" aria-live="polite"></div></div>${balik}`;
+app.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{if(b.textContent===u[i]){b.textContent=`${i+1}. ${u[i]}`;b.className='ok';b.disabled=true;i++;good();$('#fb').textContent='Tepat!';if(i===u.length)later(()=>selesai(k,stars(err)))}else{err++;bad();$('#fb').textContent='Belum. Pikirkan langkah sebelumnya dulu.'}})},
+g4(k,n){const pr=pairs(INGAT[n]);const c=shuffle(pr.flatMap((p,i)=>[[i,p[0]],[i,p[1]]]));let open=[],done=0,tries=0;
+app.innerHTML=`${kepala(k,n)}<div class="card"><p>Temukan pasangan yang cocok.</p><div class="mem">${c.map((x,i)=>`<button data-c="${i}" aria-label="Kartu ${i+1}">❓</button>`).join('')}</div><div class="fb" id="fb" aria-live="polite"></div></div>${balik}`;
+app.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{if(open.length>1||open.includes(b)||b.disabled)return;b.textContent=c[b.dataset.c][1];b.removeAttribute('aria-label');open.push(b);beep(500,.06);if(open.length<2)return;tries++;
+if(c[open[0].dataset.c][0]===c[open[1].dataset.c][0]){open.forEach(x=>{x.disabled=true;x.className='ok'});open=[];good();if(++done===pr.length)later(()=>selesai(k,tries<=pr.length*1.5?3:tries<=pr.length*2.5?2:1))}
+else{const p=open;later(()=>{p.forEach(x=>x.textContent='❓');open=[]})}})},
+g5(k,n){const list=shuffle(pairs(KATA[n]));let w=0,err=0;const show=()=>{const [kata,hint]=list[w];let h=shuffle([...kata]);if(h.join('')===kata)h.reverse();let pos=0;
+app.innerHTML=`${kepala(k,n)}<div class="card"><p><b>Kata ${w+1} dari ${list.length}</b><br>Petunjuk: ${hint}</p><div class="big" id="ans" style="font-size:2rem;overflow-wrap:anywhere">${'_ '.repeat(kata.length)}</div><div class="row" style="justify-content:center">${h.map(x=>`<button data-h="${x}">${x}</button>`).join('')}</div><div class="fb" id="fb" aria-live="polite"></div></div>${balik}`;
+app.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{if(b.dataset.h===kata[pos]){pos++;b.disabled=true;b.className='ok';beep(600,.06);$('#ans').textContent=kata.slice(0,pos)+' _'.repeat(kata.length-pos);$('#fb').textContent='';if(pos===kata.length){good();$('#fb').textContent='Kata tersusun!';later(()=>++w<list.length?show():selesai(k,stars(err)))}}else{err++;bad();$('#fb').textContent='Bukan huruf itu. Coba huruf lain.'}})};show()},
+g6(k,n){const [judul,A,ia,B,ib]=PILAH[n];const items=shuffle([...ia.split(';').map(x=>[x,A]),...ib.split(';').map(x=>[x,B])]);let i=0,err=0;
+app.innerHTML=`${kepala(k,n)}<div class="card"><p><b>${judul}</b>: masukkan ke keranjang yang tepat.</p><h3 id="it" style="text-align:center;font-size:1.6rem"></h3><div class="row" style="justify-content:center"><button data-k="${A}">🧺 ${A}</button><button data-k="${B}">🧺 ${B}</button></div><div class="fb" id="fb" aria-live="polite"></div></div>${balik}`;
+const show=()=>$('#it').textContent=items[i][0];app.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{if(i>=items.length)return;if(b.dataset.k===items[i][1]){good();$('#fb').textContent=`Tepat! ${i+1} dari ${items.length}`;if(++i===items.length)later(()=>selesai(k,stars(err)));else show()}else{err++;bad();$('#fb').textContent='Coba keranjang satunya.'}});show()}
+};
+function later(f){timers.push(setTimeout(f,800))}
+function rounds(key,title,qs,back){let i=0,score=0;const show=()=>{if(i===qs.length){const r=score/qs.length,s=r>=.9?3:r>=.7?2:1;award(key,s);good();
+app.innerHTML=`<div class="card hero">${mascot}<h2>${r>=.7?'Kamu hebat!':'Ayo coba lagi!'}</h2><div class="big">${Math.round(r*100)}</div><p>${score} dari ${qs.length} jawaban benar ${'⭐'.repeat(s)}</p><div class="row" style="justify-content:center"><button class="main" id="lagi">Main Lagi</button><button data-go="${back}">Kembali</button></div></div>`;$('#lagi').onclick=()=>go(key);return}
+const x=qs[i];app.innerHTML=`<h2>${title}</h2><div class="card"><p><b>Soal ${i+1} dari ${qs.length}</b></p><h3>${x.q}</h3><div class="opts">${x.o.map(o=>`<button>${o}</button>`).join('')}</div><div class="fb" id="fb" aria-live="polite"></div><button class="main" id="nx" hidden>Berikutnya ▶</button></div><button data-go="${back}">Keluar</button>`;
+const bs=[...app.querySelectorAll('.opts button')];bs.forEach(b=>b.onclick=()=>{const ok=b.textContent===x.a;bs.forEach(y=>{y.disabled=true;if(y.textContent===x.a)y.className='ok'});if(ok){score++;good()}else{b.className='no';bad()}$('#fb').textContent=(ok?'Benar! ':'Belum tepat. ')+x.w;$('#nx').hidden=false});
+$('#nx').onclick=()=>{i++;show()}};show()}
+
+function go(id){const m=/^(g[1-6]|q)-(\d+)$/.exec(id),n=m?+m[2]:0;if(!(m&&n<(m[1]==='q'?15:5))&&!V[id])id='menu';timers.forEach(clearInterval);timers=[];cancelAnimationFrame(raf);if(MENU.some(m=>m[0]===id)){S.seen[id]=1;save()}if(V[id])V[id]();else if(m[1]==='q')rounds(id,`Paket ${n+1}: ${PAKET[n][0]}`,shuffle(soal(n)),'kuis');else GAME[m[1]](id,n);lane();window.scrollTo(0,0)}
+function nav(id){if(location.hash.slice(1)===id)go(id);else{location.hash=id}}
+addEventListener('hashchange',()=>go(location.hash.slice(1)));
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)nav(b.dataset.go)});
+$('#bHome').onclick=()=>nav('menu');
+$('#bSnd').onclick=e=>{sound=!sound;e.target.textContent=sound?'🔊 Suara':'🔇 Bisu';e.target.setAttribute('aria-pressed',sound)};
+go(location.hash.slice(1));
+</script>
+</body>
+</html>
+
+</body></html>
